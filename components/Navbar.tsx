@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { useTranslation } from "@/lib/i18n/context";
+import { withBase } from "@/lib/basePath";
 
 export default function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -33,7 +34,7 @@ export default function Navbar() {
           {/* Logo */}
           <a href="/" className="flex items-center gap-2">
             <img
-              src="/logo.png"
+              src={withBase("/logo.png")}
               alt="Steam Buddy"
               className="h-9 w-9 rounded-full object-cover"
             />

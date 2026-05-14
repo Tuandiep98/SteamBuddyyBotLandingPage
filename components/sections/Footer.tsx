@@ -1,6 +1,7 @@
 "use client";
 
 import { useTranslation } from "@/lib/i18n/context";
+import { withBase } from "@/lib/basePath";
 
 export default function Footer() {
   const { t, lang } = useTranslation();
@@ -16,7 +17,7 @@ export default function Footer() {
         <div className="flex flex-col items-center justify-between gap-4 sm:flex-row">
           <div className="flex items-center gap-2">
             <img
-              src="/logo.png"
+              src={withBase("/logo.png")}
               alt="Steam Buddy"
               className="h-7 w-7 rounded-full object-cover"
             />

@@ -3,6 +3,7 @@
 import { useTranslation } from "@/lib/i18n/context";
 import { useLandingData } from "@/lib/hooks/useLandingData";
 import PhoneMockup from "@/components/PhoneMockup";
+import { withBase } from "@/lib/basePath";
 
 export default function Hero() {
   const { t } = useTranslation();
@@ -12,7 +13,7 @@ export default function Hero() {
     <section
       className="relative min-h-screen overflow-hidden pt-16"
       style={{
-        backgroundImage: "url('/hero-bg.png')",
+        backgroundImage: `url('${withBase("/hero-bg.png")}')`,
         backgroundSize: "cover",
         backgroundPosition: "center top",
         backgroundRepeat: "no-repeat",

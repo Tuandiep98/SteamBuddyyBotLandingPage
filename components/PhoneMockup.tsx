@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { withBase } from "@/lib/basePath";
 
 // side: xác định hướng trồi ra khi xuất hiện
 type Side = "left" | "right";
@@ -28,7 +29,7 @@ const slides: {
   cardPos: Pos;
 }[] = [
   {
-    src: "/screenshots/screen-1.png",
+    src: withBase("/screenshots/screen-1.png"),
     alt: "Steam Buddy tìm game Elden Ring",
     chip: {
       label: "/search elden ring",
@@ -47,7 +48,7 @@ const slides: {
     cardPos: { right: "-68px", top: "70px", side: "right" },
   },
   {
-    src: "/screenshots/screen-2.png",
+    src: withBase("/screenshots/screen-2.png"),
     alt: "Khuyến mãi nổi bật trên Steam",
     chip: { label: "/deal", value: "Hades", sub: "120K · -70% 🔥" },
     card: {
@@ -62,7 +63,7 @@ const slides: {
     cardPos: { right: "-66px", bottom: "140px", side: "right" },
   },
   {
-    src: "/screenshots/screen-3.png",
+    src: withBase("/screenshots/screen-3.png"),
     alt: "Wishlist alert theo dõi giảm giá",
     chip: {
       label: "/wishlist alert",
@@ -81,7 +82,7 @@ const slides: {
     cardPos: { right: "-64px", bottom: "100px", side: "right" },
   },
   {
-    src: "/screenshots/screen-4.png",
+    src: withBase("/screenshots/screen-4.png"),
     alt: "Random game picker",
     chip: { label: "/random", value: "Hollow Knight", sub: "99K · -50% 🎲" },
     card: {
@@ -97,7 +98,7 @@ const slides: {
     cardPos: { left: "-64px", top: "90px", side: "left" },
   },
   {
-    src: "/screenshots/screen-5.png",
+    src: withBase("/screenshots/screen-5.png"),
     alt: "Top wishlists cộng đồng Steam",
     chip: { label: "/top", value: "#1 Subnautica 2", sub: "695K · Sắp ra mắt" },
     card: {
@@ -112,7 +113,7 @@ const slides: {
     cardPos: { right: "-70px", top: "100px", side: "right" },
   },
   {
-    src: "/screenshots/screen-6.png",
+    src: withBase("/screenshots/screen-6.png"),
     alt: "Thống kê profile Steam cá nhân",
     chip: {
       label: "/profile",
