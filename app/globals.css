@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+:root {
+  --navy-950: #0a0f1e;
+  --navy-900: #0d1426;
+  --navy-800: #111827;
+  --navy-700: #1a2540;
+  --steam-blue: #1b9bd1;
+  --steam-blue-light: #66c0f4;
+}
+
+body {
+  background-color: var(--navy-900);
+  color: #ffffff;
+  font-family: "Inter", system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  letter-spacing: -0.01em;
+}
+
+.btn-steam {
+  background: linear-gradient(135deg, #1b9bd1, #1a82b5);
+  transition: all 0.2s ease;
+}
+
+.btn-steam:hover {
+  background: linear-gradient(135deg, #1a82b5, #1570a0);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 20px rgba(27, 155, 209, 0.4);
+}
